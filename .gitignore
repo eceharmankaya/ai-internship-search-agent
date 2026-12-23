@@ -1,0 +1,14 @@
+.env
+/data/*
+!/data/.gitkeep
+__pycache__/
+*.pyc
+
+.env.*
+!.env.example
+/config/verified_leads.json
+*.pem
+*.key
+.DS_Store
+.venv/
+.pytest_cache/

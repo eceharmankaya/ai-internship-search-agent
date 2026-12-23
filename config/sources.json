@@ -1,0 +1,35 @@
+{
+  "boards": [
+    {
+      "provider": "greenhouse",
+      "slug": "insider",
+      "company": "Insider"
+    },
+    {
+      "provider": "greenhouse",
+      "slug": "canonical",
+      "company": "Canonical"
+    },
+    {
+      "provider": "greenhouse",
+      "slug": "datadog",
+      "company": "Datadog"
+    },
+    {
+      "provider": "lever",
+      "slug": "trendyol",
+      "company": "Trendyol"
+    }
+  ],
+  "queries": [
+    "site:linkedin.com/posts (stajyer OR internship) (data OR AI OR Python) (Istanbul OR İstanbul)",
+    "site:linkedin.com/posts (hiring interns OR looking for an intern) (data science OR machine learning OR AI) remote internship",
+    "site:linkedin.com/posts (Erasmus internship OR Erasmus trainee) (data OR AI OR analytics) Europe",
+    "(site:erasmusintern.org OR site:erasmuscareers.org) (data science OR analytics OR AI OR Python) internship",
+    "(site:linkedin.com/jobs OR site:glassdoor.com OR site:indeed.com OR site:youthall.com OR site:kariyer.net) (data OR AI OR Python) internship Istanbul",
+    "remote internship data analyst AI Python Turkey worldwide 2027",
+    "Erasmus internship data science AI analytics Spain Portugal Italy Germany Czechia summer 2027",
+    "startup open internship applications data science AI Python Istanbul remote Erasmus hiring manager"
+  ],
+  "profile": "Example profile: Industrial Engineering student interested in Data Analytics, Data Science, Python, AI/ML, Automation, BI and Operations Research. Edit this profile, target locations, availability and work eligibility to match your actual preferences. Never invent qualifications or eligibility."
+}

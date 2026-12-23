@@ -1,0 +1,26 @@
+services:
+  agent:
+    build: .
+    env_file: .env
+    restart: unless-stopped
+    environment:
+      TZ: Europe/Istanbul
+      DATA_DIR: /data
+      CONFIG_PATH: /config/sources.json
+    volumes:
+      - ./data:/data
+      - ./config:/config:ro
+    ports:
+      - "127.0.0.1:8000:8000"
+  n8n:
+    image: docker.n8n.io/n8nio/n8n:stable
+    restart: unless-stopped
+    environment:
+      TZ: Europe/Istanbul
+      GENERIC_TIMEZONE: Europe/Istanbul
+    ports:
+      - "127.0.0.1:5678:5678"
+    volumes:
+      - n8n_data:/home/node/.n8n
+volumes:
+  n8n_data:
